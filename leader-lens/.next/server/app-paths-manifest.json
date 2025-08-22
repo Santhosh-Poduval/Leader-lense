@@ -1,0 +1,8 @@
+{
+  "/not-found": "app/not-found.js",
+  "/dashboard/delivery/page": "app/dashboard/delivery/page.js",
+  "/dashboard/throughput/page": "app/dashboard/throughput/page.js",
+  "/dashboard/project-management/page": "app/dashboard/project-management/page.js",
+  "/dashboard/balance/page": "app/dashboard/balance/page.js",
+  "/dashboard/quality/page": "app/dashboard/quality/page.js"
+}
